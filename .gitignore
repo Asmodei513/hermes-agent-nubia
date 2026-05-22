@@ -1,0 +1,23 @@
+# Sensitive files
+.env
+*.env
+.env.*
+!*.env.template
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Hermes specific
+.sessions/
+*.log
+.evolve_queue_state
+.chat_msg_counts.json
+.stats_offset
+.bundled_manifest
+.curator_state
+
+# Local data
+mnemosyne_data/
